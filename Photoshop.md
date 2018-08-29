@@ -1,0 +1,3 @@
+![](https://cdn.discordapp.com/attachments/349544844265390090/484396670696685579/photoshoppearl.PNG)
+
+We were asked to create something using photoshop and I took the opportunity to draw which is something I enjoy doing (less so digitally than traditionally, but that doesn't mean I don't know how to properly use the software)! This shows that I have artistic ability and could create custom art, for web pages, games, and so on. 
