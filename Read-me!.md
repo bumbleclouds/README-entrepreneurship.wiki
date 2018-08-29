@@ -1,0 +1,1 @@
+Hello! This is the page of Humla Karlsson, second year IT-media student at Stockholm Science and Innovation School. In this Wiki you can find my portfolio, different things I have created and/or achieved that I deem representative enough to share with the world! Enjoy!
