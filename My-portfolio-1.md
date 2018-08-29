@@ -1,0 +1,3 @@
+https://soundcloud.com/bumblecloud
+
+The first thing I want to account for is my soundcloud page that is alarmingly inactive but still carries the essence of me. I have uploaded just a tiny bit of what I've created up until this point, and I can't imagine not incorporating either my music into my future projects, or my future projects into my music. This is a central piece of me that I want to share with the world, and something I am proud of. 
