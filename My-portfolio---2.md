@@ -1,0 +1,3 @@
+https://17huka.ssis.nu/who%20is%20the%20fish/salmonings.html 
+
+This page is a simple compilation of some of the coding and design skills I possess used for a school project last semester. Since it was posted in unison with a couple of other webpages it doesn't display quite as much as I would have liked it to, but it still shows you some of the basics. The picture used in the tab was created by me. 
